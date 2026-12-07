@@ -119,16 +119,3 @@ Combines multiple evaluation dimensions to produce a comparative model ranking, 
 **2. Pareto Ranking**
 
 Identifies non-dominated models across multiple objectives, highlighting trade-offs between predictive performance and computational efficiency.
-
-## Repository
-
-GitHub: https://github.com/mehar5ive/BENCHLAB
-
-## Project Status
-
-Under active development.
-
----
-
-**BENCHLAB**  
-*Reproducible experimentation. Resource-aware evaluation. Informed model selection.*
