@@ -1,0 +1,31 @@
+
+# Python environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and system files
+.DS_Store
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated artifacts
+artifacts/models/*
+artifacts/results/*
+!artifacts/models/.gitkeep
+!artifacts/results/.gitkeep
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
